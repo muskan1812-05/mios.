@@ -1,0 +1,248 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WINTER WEAR COLLECTION</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: rgb(129, 125, 125);
+      line-height: 1.6;
+    }
+    
+    #Container {
+      display: grid;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    header {
+      display: flex;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      height: 10.4%;
+     background-color: rgb(23, 22, 22);
+      padding: 10px 5%;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+    
+    .social-icons {
+      display: flex;
+      gap: 10px;
+    }
+    
+    .social-icons img {
+      width: 50px;
+      height: 50px;
+      transition: transform 0.3s;
+    }
+    
+    .social-icons img:hover {
+      transform: scale(1.1);
+    }
+    
+    header h1 {
+      margin: 0;
+      font-size: clamp(18px, 4vw, 24px);
+      letter-spacing: 1px;
+    }
+    
+    nav {
+      display: flex;
+    }
+    
+    nav a {
+      color: whitesmoke;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: clamp(14px, 2vw, 16px);
+      white-space: nowrap;
+    }
+    
+    nav a:hover {
+      text-decoration: underline;
+    }
+    
+    .home {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-flow: column;
+      width: 100%;
+      height: 100vh;
+      text-align: center;
+      padding: 20px;
+      margin-top: 70px;
+    }
+    
+    .home img {
+      max-width: 200px;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom:10px;
+    }
+    
+    .home h2 {
+      font-size: clamp(24px, 5vw, 32px);
+      margin-bottom: 100px;
+    }
+    
+    .home p {
+      font-size: clamp(16px, 3vw, 20px);
+      font-style: italic;
+    }
+    
+    .menu {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      width: 100%;
+      padding: 50px 5%;
+    }
+    
+    .menu a {
+      text-decoration: none;
+      background-color: rgb(53, 49, 49);
+      padding: 8px 15px;
+      color: whitesmoke;
+      border-radius: 30px;
+      text-align: center;
+      font-size: clamp(12px, 2vw, 14px);
+      transition: background-color 0.3s;
+    }
+    
+    .menu a:hover {
+      background-color: whitesmoke;
+    }
+    
+    .shop {
+      margin-top: 80px;
+      padding: 20px 5%;
+    }
+    
+    .con {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+    
+    .category {
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    
+    .category:hover {
+      transform: translateY(-5px);
+    }
+    
+    .category img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    
+    .category h3 {
+      font-size: 18px;
+    }
+    
+    footer {
+      background-color: black;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: clamp(14px, 2vw, 16px);
+      color: aliceblue;
+    }
+    
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        padding: 10px;
+      }
+      
+      nav {
+        margin-top: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      
+      nav a {
+        margin: 5px;
+      }
+      
+      .menu {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .menu a {
+        width: 80%;
+        margin-bottom: 10px;
+      }
+      
+      .con {
+        grid-template-columns: 1fr;
+      }
+      
+      .category img {
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="social-icons">
+      <a href="https://www.email.com"><img src="https://i.pinimg.com/1200x/fb/fb/24/fbfb2441d24fb24bb2147cb4a9eed5af.jpg" alt="Email"></a>
+      <a href="https://www.instagram.com/__miso_._?igsh=dG1wanhpbGQxcThx"><img src="https://i.pinimg.com/1200x/9f/ac/f0/9facf0677330099982f62d52be93e906.jpg" alt="Instagram"></a>
+      <a href="tel:+917888601752"><img src="https://i.pinimg.com/736x/65/60/32/65603202a1012e2861adec87365efa36.jpg" alt="Phone"></a>
+    </div>
+    
+    <nav>
+      <a href="front pg.html">Home</a>
+      <a href="catewgory.html">Categories</a>
+      <a href="about us .html">About Us</a>
+      <a href="contact us.html">Contact Us</a>
+    </nav>
+  </header>
+<section class="shop" id="categories">
+    <section id="Shop" class="menu">
+      <a href="blazers.html">BLAZER</a>
+      <a href="long coats.html">LONG COAT</a>
+      <a href="sweaters.html">SWEATER</a>
+      
+    </section>
+     <div class="con">
+      <div class="category">
+        <a href="blazers.html"><img src="https://i.pinimg.com/736x/04/a7/1e/04a71e5c83b8974846d6a4e740dcbf9f.jpg" alt=""></a>
+        <h3>BLAZER</h3>
+      </div>
+      <div class="category">
+        <a href="long coats.html"><img src="https://i.pinimg.com/736x/59/70/c5/5970c590852093425ad10a401becef64.jpg" alt=""></a>
+        <h3>LONG COAT</h3>
+      </div>
+      <div class="category">
+        <a href="sweaters.html"><img src="https://i.pinimg.com/1200x/47/0b/86/470b86e61bd142f27eef646b582d38f4.jpg" alt=""></a>
+        <h3>SWEATER</h3>
+      </div>
+        </section>
+ <footer>
+    <b>&copy; 2025 Miso Threads. Made with love &amp; fashion 💖</b>
+  </footer>
+  </body>
+  </html>

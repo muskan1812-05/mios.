@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MISO - Clothing Brand</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: rgb(129, 125, 125);
+      line-height: 1.6;
+    }
+    
+    #Container {
+      display: grid;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    header {
+      display: flex;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      height: 10.4%;
+      background-color: rgb(23, 22, 22);
+      padding: 10px 5%;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+    
+    .social-icons {
+      display: flex;
+      gap: 10px;
+    }
+    
+    .social-icons img {
+      width: 50px;
+      height: 50px;
+      transition: transform 0.3s;
+    }
+    
+    .social-icons img:hover {
+      transform: scale(1.1);
+    }
+    
+    nav {
+      display: flex;
+    }
+    
+    nav a {
+      color: whitesmoke;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: clamp(14px, 2vw, 16px);
+      white-space: nowrap;
+    }
+    
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Search bar styling */
+    .search-bar {
+      position: relative;
+    }
+
+    .search-bar input {
+      padding: 8px 35px 8px 15px;
+      border-radius: 20px;
+      border: none;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .search-bar button {
+      position: absolute;
+      right: 5px;
+      top: 3px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+    }
+
+    .search-bar img {
+      width: 20px;
+      height: 20px;
+    }
+
+    .home {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-flow: column;
+      width: 100%;
+      height: 100vh;
+      text-align: center;
+      padding: 20px;
+      margin-top: 70px;
+      position: relative;
+    }
+
+    /* Offer templates */
+    .offer-left, .offer-right {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgb(53, 49, 49);
+      color: white;
+      padding: 20px;
+      width: 180px;
+      height: 120px;
+      border-radius: 15px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 16px;
+      font-weight: bold;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.4);
+      transition: transform 0.3s;
+    }
+
+    .offer-left:hover, .offer-right:hover {
+      transform: translateY(-50%) scale(1.05);
+    }
+
+    .offer-left {
+      left: 5%;
+    }
+
+    .offer-right {
+      right: 5%;
+    }
+
+    .home img {
+      max-width: 200px;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+    
+    .home h2 {
+      font-size: clamp(24px, 5vw, 32px);
+      margin-bottom: 100px;
+    }
+    
+    .home p {
+      font-size: clamp(16px, 3vw, 20px);
+      font-style: italic;
+    }
+
+    .shop {
+      margin-top: 80px;
+      padding: 20px 5%;
+    }
+
+    .con {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .category {
+      text-align: center;
+      transition: transform 0.3s;
+      background-color: rgb(53, 49, 49);
+      padding: 10px;
+      border-radius: 10px;
+    }
+
+    .category:hover {
+      transform: translateY(-5px);
+    }
+
+    .category img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .category h3 {
+      font-size: 18px;
+      color: white;
+    }
+
+    footer {
+      background-color: black;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: clamp(14px, 2vw, 16px);
+      color: aliceblue;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        padding: 10px;
+      }
+      
+      nav {
+        margin-top: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      
+      nav a {
+        margin: 5px;
+      }
+
+      .search-bar {
+        margin-top: 10px;
+      }
+      
+      .offer-left, .offer-right {
+        display: none;
+      }
+      
+      .con {
+        grid-template-columns: 1fr;
+      }
+      
+      .category img {
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="social-icons">
+      <a href="https://www.email.com"><img src="https://i.pinimg.com/1200x/fb/fb/24/fbfb2441d24fb24bb2147cb4a9eed5af.jpg" alt="Email"></a>
+      <a href="https://www.instagram.com/the_sonrisa_collection?igsh=MWp5M3dtcXI1YmxyZQ=="><img src="https://i.pinimg.com/1200x/9f/ac/f0/9facf0677330099982f62d52be93e906.jpg" alt="Instagram"></a>
+      <a href="tel:+917888601752"><img src="https://i.pinimg.com/736x/65/60/32/65603202a1012e2861adec87365efa36.jpg" alt="Phone"></a>
+    </div>
+
+    <!-- Search bar -->
+    <div class="search-bar">
+      <input id="searchInput" type="text" placeholder="Search items...">
+      <button id="searchBtn"><img src="https://cdn-icons-png.flaticon.com/512/54/54481.png" alt="Search"></button>
+    </div>
+
+    <nav>
+      <a href="front pg.html">Home</a>
+      <a href="catewgory.html">Categories</a>
+      <a href="about us.html">About Us</a>
+      <a href="contact us.html">Contact Us</a>
+    </nav>
+  </header>
+
+  <section class="home">
+    <div class="offer-left">🔥 50% OFF Winter Sale!</div>
+
+    <div class="home1">  
+      <div>
+        <img src="misologo.jpg" alt="Miso Threads">
+        <p><i>Style worth Sinning for</i></p>
+      </div> 
+      <div class="home2">
+        <h2>Miso Threads</h2>
+      <p>Welcome to MISO - Don't Blame us for the Stares!</p>
+      </div>
+    </div>
+
+    <div class="offer-right">✨ New Arrivals Out Now!</div>
+  </section>
+
+  <section class="shop" id="shop">
+    
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <b>&copy; 2025 Miso Threads. Made with love &amp; fashion 💖</b>
+  </footer>
+
+  <!-- JavaScript for Search -->
+  <script>
+    const searchInput = document.getElementById("searchInput");
+    const searchBtn = document.getElementById("searchBtn");
+    const productList = document.getElementById("productList");
+    const products = productList.getElementsByClassName("category");
+
+    function searchItems() {
+      const filter = searchInput.value.toLowerCase();
+      for (let i = 0; i < products.length; i++) {
+        const title = products[i].querySelector("h3").textContent.toLowerCase();
+        if (title.includes(filter)) {
+          products[i].style.display = "";
+        } else {
+          products[i].style.display = "none";
+        }
+      }
+    }
+
+    searchBtn.addEventListener("click", searchItems);
+    searchInput.addEventListener("keyup", searchItems);
+  </script>
+</body>
+</html>

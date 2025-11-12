@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MISO - Categories</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: rgb(129, 125, 125);
+      color: white;
+    }
+
+    header {
+      display: flex;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      height: 10.4%;
+      background-color: rgb(23, 22, 22);
+      padding: 10px 5%;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-icons img {
+      width: 50px;
+      height: 50px;
+      transition: transform 0.3s;
+    }
+
+    .social-icons img:hover {
+      transform: scale(1.1);
+    }
+
+    nav {
+      display: flex;
+    }
+
+    nav a {
+      color: whitesmoke;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: clamp(14px, 2vw, 16px);
+      white-space: nowrap;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Search Bar */
+    .search-bar {
+      position: relative;
+    }
+
+    .search-bar input {
+      padding: 8px 35px 8px 15px;
+      border-radius: 20px;
+      border: none;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .search-bar button {
+      position: absolute;
+      right: 5px;
+      top: 3px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+    }
+
+    .search-bar img {
+      width: 20px;
+      height: 20px;
+    }
+
+    /* Category section */
+    .category-section {
+      margin-top: 100px;
+      padding: 40px 5%;
+      text-align: center;
+    }
+
+    .category-section h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #fff;
+    }
+
+    .categories {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .cat-box {
+      background-color: rgb(53, 49, 49);
+      width: 140px;
+      height: 160px;
+      border-radius: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+
+    .cat-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+    }
+
+    .cat-box img {
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+
+    .cat-box h3 {
+      font-size: 16px;
+      color: white;
+    }
+
+    footer {
+      background-color: black;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: clamp(14px, 2vw, 16px);
+      color: aliceblue;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        padding: 10px;
+      }
+
+      nav {
+        margin-top: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      nav a {
+        margin: 5px;
+      }
+
+      .search-bar {
+        margin-top: 10px;
+      }
+
+      .cat-box {
+        width: 120px;
+        height: 140px;
+      }
+
+      .cat-box img {
+        width: 70px;
+        height: 70px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="social-icons">
+      <a href="https://www.email.com"><img src="https://i.pinimg.com/1200x/fb/fb/24/fbfb2441d24fb24bb2147cb4a9eed5af.jpg" alt="Email"></a>
+      <a href="https://www.instagram.com/the_sonrisa_collection?igsh=MWp5M3dtcXI1YmxyZQ=="><img src="https://i.pinimg.com/1200x/9f/ac/f0/9facf0677330099982f62d52be93e906.jpg" alt="Instagram"></a>
+      <a href="tel:+917888601752"><img src="https://i.pinimg.com/736x/65/60/32/65603202a1012e2861adec87365efa36.jpg" alt="Phone"></a>
+    </div>
+
+    <div class="search-bar">
+      <input id="searchInput" type="text" placeholder="Search categories...">
+      <button id="searchBtn"><img src="https://cdn-icons-png.flaticon.com/512/54/54481.png" alt="Search"></button>
+    </div>
+
+    <nav>
+      <a href="front pg.html">Home</a>
+      <a href="catewgory.html">Categories</a>
+      <a href="about us.html">About Us</a>
+      <a href="contact us.html">Contact Us</a>
+    </nav>
+  </header>
+
+  <section class="category-section">
+  <h2>Shop by Category</h2>
+  <div class="categories" id="categoryList">
+
+    <a href="Bottom wear.html" class="cat-box">
+      <img src="https://i.pinimg.com/736x/7b/13/e6/7b13e6663676e2b828469cfe20920cbf.jpg" alt="bottom wear">
+      <h3>Bottom wear</h3>
+    </a>
+
+    <a href="indian wear.html" class="cat-box">
+      <img src="https://i.pinimg.com/1200x/48/21/31/48213177de3111160d0b3fd2384849ef.jpg" alt="indian wear">
+      <h3>Traditional</h3>
+    </a>
+
+    <a href="westen wear.html" class="cat-box">
+      <img src="https://i.pinimg.com/1200x/7a/7b/21/7a7b219e407af8e28ee236a0ddfc01c2.jpg" alt="Western wear">
+      <h3>Western attire</h3>
+    </a>
+
+    <a href="winter wear.html" class="cat-box">
+      <img src="https://i.pinimg.com/736x/00/4e/0f/004e0fdd2cb3dae474a49bfd7c5e6a8d.jpg" alt="winter wear">
+      <h3>Woolen</h3>
+    </a>
+
+    <a href="footwear.html" class="cat-box">
+      <img src="https://i.pinimg.com/736x/d1/ba/d7/d1bad78c2c22617cee3bcdbd3e023748.jpg" alt="Footwear">
+      <h3>Footwear</h3>
+    </a>
+
+    <a href="purse.html" class="cat-box">
+      <img src="https://i.pinimg.com/1200x/a0/24/8e/a0248e1427778920c3966e3efb98fc1b.jpg" alt="bags">
+      <h3>Accessories</h3>
+    </a>
+
+  </div>
+</section>
+
+
+<script>
+  const searchInput = document.getElementById("searchInput");
+  const searchBtn = document.getElementById("searchBtn");
+  const categoryList = document.getElementById("categoryList");
+  const categories = categoryList.getElementsByClassName("cat-box");
+
+  function searchCategory() {
+    const filter = searchInput.value.toLowerCase();
+    for (let i = 0; i < categories.length; i++) {
+      const title = categories[i].querySelector("h3").textContent.toLowerCase();
+      if (title.includes(filter)) {
+        categories[i].style.display = "";
+      } else {
+        categories[i].style.display = "none";
+      }
+    }
+  }
+
+  searchBtn.addEventListener("click", searchCategory);
+  searchInput.addEventListener("keyup", searchCategory);
+</script>
+</body>
+<footer>
+  <b>&copy; 2025 Miso Threads. Made with love &amp; fashion 💖</b>
+</footer>
+
+</html>
